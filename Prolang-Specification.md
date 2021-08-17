@@ -3,11 +3,11 @@
 ## Models
 **YearCategory**
   - id: string
-  - name: string;unique
+  - name: string; unique
 
 **Author**
   - id: string
-  - name: string;unique
+  - name: string; unique
   - dateOfBirth?: Date
   - country?: string
   - link?: string
