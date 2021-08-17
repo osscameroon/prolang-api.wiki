@@ -1,4 +1,4 @@
-# REST Endpoints
+## REST Endpoints
 
 
-# GraphQL Queries
+## GraphQL Queries
