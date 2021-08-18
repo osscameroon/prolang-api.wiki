@@ -1,31 +1,36 @@
 # Entities
 
 ## Models
-**YearCategory**
+**YearGroup**
   - id: string
   - name: string; unique
 
 **Author**
   - id: string
   - name: string; unique
-  - dateOfBirth?: Date
+  - birthDate?: Date
   - country?: string
   - link?: string
   - picture?: string
 
 **Language**
   - id: string
-  - yearCategory: YearCategory
-  - year: number
+  - yearGroup: YearGroups
+  - years: number[]
+  - yearConfirmed: boolean;
   - name: string;
-  - author: string;
+  - nameExtra?: string;
+  - company?: string;
+  - link?: string;
+  - yearGroup: string;
+  - authors: string[];
   - predecessors: string[];
 
 **Request Log**
   - id: string
   - type: string (rest | graphql)
   - endpoint: string
-  - ip: string
+  - ipAddress: string
   - succeed: boolean
 
 Note: All the models have the field `createdAt` and `updatedAt`
