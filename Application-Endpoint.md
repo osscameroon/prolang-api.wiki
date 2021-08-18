@@ -8,6 +8,7 @@
 * /languages/:id
 
 * /languages/search/:keyword
+  - query parameters: fields
 
 * /categories
 
@@ -15,6 +16,14 @@
 
 * /categories/:name/languages
   - query parameters: page, fields
+
+* /authors/all
+  - query parameters: fields
+
+* /authors
+  - query parameters: page, fields
+
+
 
 ## GraphQL Queries
 * allLanguages()
@@ -24,3 +33,5 @@
 * categories(page: Int)
 * category(id: ID!)
 * languagesByCategory(categoryId: string!)
+* allAuthors()
+* authors(page: Int)
