@@ -12,7 +12,7 @@
 * /categories/:id
 
 * /categories/:name/languages
-  - query parameters: page, fields
+  - query parameters: search, page, fields
 
 * /authors/all
   - query parameters: search, fields
