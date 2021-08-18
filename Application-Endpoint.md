@@ -1,14 +1,11 @@
 ## REST Endpoints
 * /languages
-  - query parameters: page, fields
+  - query parameters: search, page, fields
 
 * /languages/all
-  - query parameters: fields
+  - query parameters: search, fields
 
 * /languages/:id
-
-* /languages/search/:keyword
-  - query parameters: fields
 
 * /categories
 
@@ -18,10 +15,12 @@
   - query parameters: page, fields
 
 * /authors/all
-  - query parameters: fields
+  - query parameters: search, fields
 
 * /authors
-  - query parameters: page, fields
+  - query parameters: search, page, fields
+
+* /authors/:id
 
 
 
