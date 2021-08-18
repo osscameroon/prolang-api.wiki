@@ -1,4 +1,4 @@
-# Prolang API Specification
+# Entities
 
 ## Models
 **YearCategory**
