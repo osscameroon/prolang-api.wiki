@@ -7,12 +7,12 @@
 
 * /languages/:id
 
-* /categories
-
-* /categories/:id
-
-* /categories/:name/languages
+* /languages/years-groups/:name/
   - query parameters: search, page, fields
+
+* /years-groups
+
+* /years-groups/:id
 
 * /authors/all
   - query parameters: search, fields
@@ -31,6 +31,6 @@
 * searchLanguages(keyword: String!)
 * categories(page: Int)
 * category(id: ID!)
-* languagesByCategory(categoryId: string!)
+* languagesByYearGroup(yearGroupId: string!)
 * allAuthors()
 * authors(page: Int)
